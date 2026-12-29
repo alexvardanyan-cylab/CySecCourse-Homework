@@ -1,0 +1,3 @@
+# Password files must never be committed
+*.pw
+*.pw.txt
